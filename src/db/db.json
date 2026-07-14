@@ -1,0 +1,148 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Truffle French Fries",
+      "nameTh": "มันฝรั่งทอดทรัฟเฟิล",
+      "price": 180,
+      "category": "Appetizers",
+      "description": "Crispy golden French fries tossed in black truffle oil, topped with freshly grated parmesan cheese and fresh parsley.",
+      "descriptionTh": "มันฝรั่งทอดกรอบสีทอง คลุกน้ำมันทรัฟเฟิลดำ โรยด้วยพาร์เมซานชีสขูดสดและพาร์สลีย์",
+      "image": "truffle_fries",
+      "tags": ["Popular", "Vegetarian"],
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Salmon Carpaccio",
+      "nameTh": "คาปาชิโอแซลมอน",
+      "price": 320,
+      "category": "Appetizers",
+      "description": "Thinly sliced fresh Atlantic salmon served with extra virgin olive oil, capers, lemon zest, and wild baby arugula.",
+      "descriptionTh": "แซลมอนแอตแลนติกสดสไลด์บาง เสิร์ฟพร้อมน้ำมันมะกอกเอ็กซ์ตร้าเวอร์จิ้น เคเปอร์ ผิวเลมอน และร็อคเก็ตป่า",
+      "image": "salmon_carpaccio",
+      "tags": ["Fresh", "Chef Recommended"],
+      "rating": 4.9
+    },
+    {
+      "id": 3,
+      "name": "Classic Tomato Bruschetta",
+      "nameTh": "บรูสเก็ตต้ามะเขือเทศ",
+      "price": 150,
+      "category": "Appetizers",
+      "description": "Toasted artisan sourdough topped with diced heirloom tomatoes, fresh basil, garlic, and a drizzle of aged balsamic glaze.",
+      "descriptionTh": "ขนมปังซาวโดวจ์ปิ้งกรอบ หน้ามะเขือเทศแฮร์ลูมหั่นเต๋า ใบโหระพาอิตาเลียน กระเทียม และซอสบัลซามิกเข้มข้น",
+      "image": "bruschetta",
+      "tags": ["Vegetarian"],
+      "rating": 4.5
+    },
+    {
+      "id": 4,
+      "name": "Angus Ribeye Steak",
+      "nameTh": "สเต็กเนื้อริบอายแองกัส",
+      "price": 850,
+      "category": "Mains",
+      "description": "Premium 300g Angus ribeye steak grilled to your liking, served with roasted garlic baby potatoes and red wine reduction.",
+      "descriptionTh": "สเต็กริบอายแองกัสพรีเมียม 300 กรัม ย่างตามความสุกที่คุณเลือก เสิร์ฟพร้อมมันฝรั่งอบกระเทียมและซอสไวน์แดง",
+      "image": "ribeye_steak",
+      "tags": ["Premium", "Best Seller"],
+      "rating": 5.0
+    },
+    {
+      "id": 5,
+      "name": "Spicy Lobster Pasta",
+      "nameTh": "พาสต้าล็อบสเตอร์สไปซี่",
+      "price": 690,
+      "category": "Mains",
+      "description": "Spaghetti tossed in a rich, spicy cherry tomato sauce with a whole succulent lobster tail, fresh garlic, and chili flakes.",
+      "descriptionTh": "สปาเก็ตตี้ผัดซอสมะเขือเทศเข้มข้นรสเผ็ดร้อน พร้อมหางล็อบสเตอร์ชิ้นโต กระเทียมสด และพริกแห้ง",
+      "image": "lobster_pasta",
+      "tags": ["Spicy", "Chef Recommended"],
+      "rating": 4.9
+    },
+    {
+      "id": 6,
+      "name": "Pan-Seared Salmon",
+      "nameTh": "แซลมอนย่างซอสเลมอนบัตเตอร์",
+      "price": 450,
+      "category": "Mains",
+      "description": "Crispy skin Atlantic salmon fillet served over a bed of grilled asparagus and topped with a velvety lemon butter cream sauce.",
+      "descriptionTh": "แซลมอนแอตแลนติกย่างหนังกรอบ เสิร์ฟบนหน่อไม้ฝรั่งย่าง ราดซอสเนยมะนาวเนื้อเนียนนุ่ม",
+      "image": "grilled_salmon",
+      "tags": ["Healthy"],
+      "rating": 4.7
+    },
+    {
+      "id": 7,
+      "name": "Truffle Mushroom Risotto",
+      "nameTh": "ริซอตโต้เห็ดทรัฟเฟิล",
+      "price": 390,
+      "category": "Mains",
+      "description": "Creamy Arborio rice cooked with wild mushrooms, white wine, and black truffle paste, finished with parmesan and butter.",
+      "descriptionTh": "ข้าวริซอตโต้ปรุงสไตล์อิตาเลียนแท้กับเห็ดป่า ไวน์ขาว และทรัฟเฟิลดำ โรยพาร์เมซานชีสและเนย",
+      "image": "risotto",
+      "tags": ["Vegetarian", "Popular"],
+      "rating": 4.8
+    },
+    {
+      "id": 8,
+      "name": "Belgian Chocolate Lava Cake",
+      "nameTh": "ช็อกโกแลตลาวาเค้ก",
+      "price": 220,
+      "category": "Desserts",
+      "description": "Warm Belgian chocolate cake with a molten chocolate center, served with premium vanilla bean ice cream and fresh berries.",
+      "descriptionTh": "เค้กช็อกโกแลตเบลเยียมอุ่นๆ ไส้ช็อกโกแลตไหลเยิ้ม เสิร์ฟพร้อมไอศกรีมวานิลลาแท้และเบอร์รี่สด",
+      "image": "lava_cake",
+      "tags": ["Sweet", "Best Seller"],
+      "rating": 4.9
+    },
+    {
+      "id": 9,
+      "name": "Classic Crème Brûlée",
+      "nameTh": "เครมบรูเล่คลาสสิก",
+      "price": 180,
+      "category": "Desserts",
+      "description": "Rich custard base topped with a contrasting layer of hardened caramelized sugar, infused with Madagascar vanilla.",
+      "descriptionTh": "คัสตาร์ดเนื้อเนียนนุ่มหอมกลิ่นวานิลลามาดากัสการ์ ด้านหน้าเคลือบด้วยน้ำตาลไหม้กรอบสีทอง",
+      "image": "creme_brulee",
+      "tags": ["Sweet"],
+      "rating": 4.6
+    },
+    {
+      "id": 10,
+      "name": "Artisan Tiramisu",
+      "nameTh": "ทิรามิสุสูตรดั้งเดิม",
+      "price": 200,
+      "category": "Desserts",
+      "description": "Layers of espresso-soaked ladyfingers and velvety mascarpone cream, dusted with premium cocoa powder.",
+      "descriptionTh": "เลดี้ฟิงเกอร์ชุ่มน้ำกาแฟเอสเปรสโซ่ สลับชั้นกับครีมมาสคาร์โปนเนียนนุ่ม โรยผงโกโก้พรีเมียม",
+      "image": "tiramisu",
+      "tags": ["Signature"],
+      "rating": 4.8
+    },
+    {
+      "id": 11,
+      "name": "Etoile Gold Mocktail",
+      "nameTh": "เอตวลโกลด์ม็อกเทล",
+      "price": 150,
+      "category": "Drinks",
+      "description": "A refreshing blend of passionfruit, fresh lime, mint leaves, sparkling soda, and a touch of organic honey syrup.",
+      "descriptionTh": "เครื่องดื่มสุดสดชื่นที่ผสมผสานเสาวรส มะนาวสด ใบสะระแหน่ โซดาซ่า และน้ำผึ้งออร์แกนิก",
+      "image": "mocktail",
+      "tags": ["Refreshing", "Signature"],
+      "rating": 4.7
+    },
+    {
+      "id": 12,
+      "name": "Premium Uji Matcha",
+      "nameTh": "มัทฉะอูจิพรีเมียม",
+      "price": 120,
+      "category": "Drinks",
+      "description": "Authentic ceremonial grade Japanese green tea whisked with milk (hot or iced, sweet or unsweetened).",
+      "descriptionTh": "ชาเขียวญี่ปุ่นเกรดพิธีการแท้ นำมาชงอย่างพิถีพิถันกับนมสด เสิร์ฟร้อนหรือเย็น หวานน้อยหรือไม่หวาน",
+      "image": "matcha",
+      "tags": ["Healthy"],
+      "rating": 4.6
+    }
+  ]
+}
